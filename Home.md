@@ -1,6 +1,7 @@
 Java Based Town Builder Game
 
 Review: https://www.youtube.com/watch?v=PqnIRZAW8WM&t=813s
+Gameplay: https://youtu.be/PD628YveBho
 
 
 ![image](https://user-images.githubusercontent.com/13801775/181057940-c4bb60e3-a9e7-4f08-bff0-188dd4c4194f.png)
