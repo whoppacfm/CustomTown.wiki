@@ -4,7 +4,7 @@ Gameplay: https://youtu.be/PD628YveBho
 <br/>
 Review: https://www.youtube.com/watch?v=PqnIRZAW8WM&t=813s
 <br/>
-Community Build: https://whoppagamer.itch.io/communitybuild
+Community Builder: https://whoppagamer.itch.io/communitybuild
 
 
 ![image](https://user-images.githubusercontent.com/13801775/181057940-c4bb60e3-a9e7-4f08-bff0-188dd4c4194f.png)
